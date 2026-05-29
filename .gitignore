@@ -1,0 +1,12 @@
+# Jupyter Notebook geçici dosyaları
+.ipynb_checkpoints/
+
+# Üretilen sonuç klasörü (Kodu çalıştıranlar bunları zaten kendi üretecektir)
+results/
+
+# Arşiv dosyaları
+*.zip
+
+# İdari ve akademik görev dosyaları
+24-25Fall_BLG202E_Grades*.pdf
+NMP_YC.pdf
